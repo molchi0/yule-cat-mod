@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "yule_cat",
+  "version": "${version}",
+  "name": "Devilish Yule Cat",
+  "description": "Дьявольский (йольский) кот: пухлый, маленький, пучеглазый, очень быстрый. Умирает от одного удара. Кусает на 1 сердечко, накладывает тошноту и погибает, если нанёс урон игроку. Сам не появляется: только по команде или из яйца призыва.",
+  "authors": [
+    "Артём"
+  ],
+  "license": "MIT",
+  "icon": "assets/yule_cat/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.yulecat.YuleCatMod"
+    ],
+    "client": [
+      "net.yulecat.client.YuleCatClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
